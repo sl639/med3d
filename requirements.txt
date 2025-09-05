@@ -1,0 +1,15 @@
+# 基础依赖
+numpy>=1.19.5
+PyQt5>=5.15.4
+vtk>=9.0.1
+matplotlib>=3.3.4
+
+# 医学影像处理
+pydicom>=2.1.2
+nibabel>=3.2.1
+SimpleITK>=2.0.2
+
+# 可选依赖（用于高级功能）
+scipy>=1.6.0
+scikit-image>=0.18.1
+    
